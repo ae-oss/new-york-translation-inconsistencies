@@ -15,7 +15,7 @@ export default function FederalStatePage() {
     <section className="context-panel">
       <h2>What this register means</h2>
       <p>A difference in published guidance does not itself prove that New York administered a program unlawfully. We identify the exact federal rule or approved plan, the New York publication, the people and process it covers, and what remains unverified. State rules can also provide broader protection than federal minimums.</p>
-      <p className="muted">Status is assigned to each comparison. The two approved cases below are already in the site's findings dataset; the later research records are not added to the approved count. No patient-level harm or federal enforcement decision has been established for the later records.</p>
+      <p className="muted">Status is assigned to each comparison. The approved cases below are already in the site's findings dataset; the research-stage records are excluded from that count. No individual harm or federal enforcement decision has been established for the later records.</p>
     </section>
 
     <section aria-labelledby="approved-federal-state">
@@ -26,10 +26,10 @@ export default function FederalStatePage() {
         const claim = claimFor(finding);
         const source = claim && sourceFor(claim);
         return <article className="finding-card" key={finding.id}>
-          <div className="eyebrow">Approved · New York DOH guidance versus federal Medicare rule</div>
+          <div className="eyebrow">Approved · {source?.issue_id === "snap-public-guidance" ? "New York SNAP instructions versus federal eligibility rule" : "New York DOH guidance versus federal Medicare rule"}</div>
           <h2><Link href={`/findings/${finding.id}/`}>{finding.title}</Link></h2>
           <p>{claim?.analysis}</p>
-          <p className="muted">{source?.title} · {claim?.significance} potential significance · No documented patient harm</p>
+          <p className="muted">{source?.title} · {claim?.significance} potential significance · No documented individual harm</p>
           <Link href={`/findings/${finding.id}/`}>Read the source and rule comparison →</Link>
         </article>;
       })}

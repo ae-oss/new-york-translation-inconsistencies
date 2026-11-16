@@ -1,7 +1,7 @@
 {
-  "as_of": "2026-11-12",
-  "stage": "Reviewed New York guidance-versus-law findings with bounded hospital patient-rights expansion",
-  "notice": "Six independently reviewed guidance-versus-law findings are published, including four from a targeted hospital patient-rights review. Records and discharge claims were checked; the 48-page booklet and New York healthcare sector were not fully screened. Seven older expansion clusters remain provisional.",
+  "as_of": "2026-11-16",
+  "stage": "Eight independently reviewed guidance-versus-law findings; bounded SNAP and hospital source checks",
+  "notice": "Eight independently reviewed guidance-versus-law findings are published: two initial cases, four hospital patient-rights cases, and two SNAP instruction-booklet cases. The SNAP conclusions concern a linked Rev. 12/23 booklet, not proven benefit decisions. Other research leads remain provisional, rejected, or source-limited.",
   "issues": [
     {
       "id": "paid-sick-leave",
@@ -112,6 +112,23 @@
       "limitations": "The current DOH hub links the March 2023 PDF. Its relevant pages and edition marker were visually checked against a preserved PDF from an official alternate DOH host; the primary PDF endpoint blocked command-line binary retrieval. The live HTML section 1 has an older January 2018 footer and was used only as corroboration. Eleven discharge and fourteen records claims received targeted checks, not full-document screening. No actual patient harm or hospital practice was documented.",
       "claims_identified_topic_level": 25,
       "claims_screened_topic_level": 25
+    },
+    {
+      "id": "snap-public-guidance",
+      "title": "SNAP application instructions: work-rule and noncitizen eligibility",
+      "summary": "Publicly linked New York SNAP instructions compared with current federal eligibility rules and the September 2026 court ruling.",
+      "scope": "Targeted legal review of printed pages 9–10 of LDSS-4826A (Rev. 12/23), linked from the live NYC HRA application page. The remaining booklet pages were not screened in full.",
+      "legal_questions": [
+        "Do the booklet’s ABAWD time-limit exceptions match the post-2025 federal rule?",
+        "Does its list of noncitizen eligibility routes reflect the narrowed statute and the 2026 ruling for humanitarian-background lawful permanent residents?"
+      ],
+      "agency_ids": [
+        "ny-otda"
+      ],
+      "status": "Two exact-page findings independently reviewed and approved 15 November 2026",
+      "limitations": "The user-downloaded PDF has official OTDA origin metadata and a preserved hash and page images. A second live-server binary hash was unavailable. Both findings address public wording; neither documents an erroneous benefits decision, reliance, or harm. Later state and city guidance gives corrected explanations.",
+      "claims_identified_topic_level": 2,
+      "claims_screened_topic_level": 2
     }
   ],
   "agencies": [
@@ -144,6 +161,12 @@
       "name": "New York State Workers' Compensation Board",
       "jurisdiction": "New York State",
       "url": "https://www.wcb.ny.gov/"
+    },
+    {
+      "id": "ny-otda",
+      "name": "New York State Office of Temporary and Disability Assistance",
+      "jurisdiction": "New York State",
+      "url": "https://otda.ny.gov/"
     }
   ],
   "sources": [
@@ -1134,6 +1157,31 @@
         "image": null,
         "image_sha256": null
       }
+    },
+    {
+      "id": "snap:LDSS4826A",
+      "issue_id": "snap-public-guidance",
+      "agency_id": "ny-otda",
+      "title": "How to Complete the SNAP Application, LDSS-4826A (Rev. 12/23)",
+      "url": "https://otda.ny.gov/programs/applications/4826A.pdf",
+      "language": "en",
+      "publication_date": "Rev. 12/23 (edition marker; exact first-publication date not established)",
+      "accessed_at": "2026-11-15",
+      "current_relevance": "Residual",
+      "coverage": "partially_screened",
+      "claim_ids": [
+        "snap:FS01",
+        "snap:FS02"
+      ],
+      "screen_note": "Printed pages 9–10 inspected and independently reviewed against post-2025 law; no full-booklet legal audit.",
+      "capture": {
+        "file": "research/legal-misrepresentation/evidence/2026-11-15/otda-ldss-4826a-user-download-2026-11-15.pdf",
+        "sha256": "58a0325e50003ae2bcbb0b3f532a3ea2e4efd6a96b09a8b9edbb9f210e5c53b8",
+        "captured_at": "2026-11-15",
+        "kind": "official OTDA PDF downloaded by user; download-origin metadata names OTDA URL; entire 10-page binary retained",
+        "image": null,
+        "image_sha256": null
+      }
     }
   ],
   "rules": [
@@ -1465,6 +1513,48 @@
       "applicability": "Hospital patient record review, not every type of provider or copying request.",
       "qualifications": "The general DOH records page also covers non-hospital practitioners for whom Public Health Law §18(2)(e) permits reasonable inspection charges.",
       "corroboration": []
+    },
+    {
+      "id": "snap:ABAWD2025",
+      "issue_id": "snap-public-guidance",
+      "citation": "Food and Nutrition Act § 6(o)(3), as amended by Pub. L. 119-21 § 10102",
+      "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
+      "text": "The 2025 amendment removed homelessness, veteran status, and former foster youth as standalone ABAWD time-limit exceptions; changed the age and dependent-child thresholds; and added specified Indigenous exceptions.",
+      "exact_text": "under 18, or over 65, years of age",
+      "effective_date": "2025-07-04 enactment; New York implementation described from 2025-11-01",
+      "applicability": "SNAP ABAWD three-month time limit, subject to individual screening, other exceptions, good cause, and any applicable waiver; this is distinct from general SNAP work rules.",
+      "qualifications": "A later OTDA directive and NYC notice explain the current screening. The old booklet does not prove the state applies the old rule. Age 60–64 may have separate general work-rule treatment; do not infer an individual eligibility outcome from age alone.",
+      "corroboration": [
+        {
+          "label": "OTDA 25-ADM-03-P, October 2025",
+          "url": "https://otda.ny.gov/policy/directives/2025/ADM/25-ADM-03-P.pdf"
+        },
+        {
+          "label": "NYC HRA 2026 ABAWD notice",
+          "url": "https://www.nyc.gov/assets/hra/downloads/pdf/services/snap/FIA-1251a-E.pdf"
+        }
+      ]
+    },
+    {
+      "id": "snap:NONCITIZEN2025",
+      "issue_id": "snap-public-guidance",
+      "citation": "Food and Nutrition Act § 6(f), as amended by Pub. L. 119-21 § 10108",
+      "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
+      "text": "The amended statute limits SNAP eligibility to resident citizens or nationals, lawful permanent residents, Cuban/Haitian entrants, and qualifying Compact of Free Association residents, subject to other eligibility requirements. Refugee or asylee status alone is no longer a listed route.",
+      "exact_text": "an alien lawfully admitted for permanent residence as an immigrant",
+      "effective_date": "2025-07-04 enactment; NYC describes implementation from 2026-04-01",
+      "applicability": "Noncitizen SNAP eligibility under federal law. A mixed-status household may apply for eligible members. The September 2026 ruling preserves eligibility and the no-wait exception for specified humanitarian-background people who became lawful permanent residents.",
+      "qualifications": "The court did not restore standalone refugee/asylee eligibility. It held that humanitarian-background LPRs remain eligible regardless of former status and are exempt from the five-year wait. The booklet says “may be eligible” and is not a guarantee of benefits.",
+      "corroboration": [
+        {
+          "label": "New York v. Rollins, 17 September 2026, pp. 27–32",
+          "url": "https://storage.courtlistener.com/recap/gov.uscourts.ord.190652/gov.uscourts.ord.190652.107.0.pdf"
+        },
+        {
+          "label": "NYC HRA April 2026 community update",
+          "url": "https://www.nyc.gov/site/hra/partners/community-updates.page"
+        }
+      ]
     }
   ],
   "claims": [
@@ -2461,6 +2551,60 @@
       "limitations": "Targeted negative control; not a full-publication audit.",
       "independently_reviewed": true,
       "screened_at": "2026-11-12"
+    },
+    {
+      "id": "snap:FS01",
+      "issue_id": "snap-public-guidance",
+      "source_id": "snap:LDSS4826A",
+      "rule_ids": [
+        "snap:ABAWD2025"
+      ],
+      "exact_quote": "Under 18 years of age or 53 years of age or older;",
+      "location": "LDSS-4826A Rev. 12/23, printed and physical PDF p. 9, ABAWD exceptions list",
+      "surrounding_context": "The same list separately names homelessness, former foster care through age 24, a household member under age 18, and veteran status as ways to avoid the additional time-limit requirement.",
+      "outcome": "supported_misrepresentation",
+      "confidence": "High",
+      "significance": "Major",
+      "current_relevance": "Residual",
+      "historical_classification": "Outdated guidance",
+      "analysis": "The linked applicant booklet presents obsolete ABAWD time-limit exceptions. The post-2025 federal rule and OTDA implementation removed several standalone exceptions and changed the age and dependent-child thresholds. This is a discrepancy in public instructions, while newer New York notices give the corrected rule.",
+      "counterargument": "The booklet predates the law and uses a general introductory list. Later OTDA and NYC notices correct the rule; other exemptions, screening, good cause, and waivers may protect an individual. There is no evidence that a caseworker used the old list.",
+      "reviewer_outcome": "A separate reviewer inspected the exact preserved PDF pages, the statute, OTDA implementation, and the 2026 court order on 15 November 2026 and upheld this document-level finding with these limits.",
+      "example": "A healthy 55-year-old applicant without a child under 14 reads the old age exception and believes the three-month ABAWD time limit cannot apply. Current screening could reach a different answer depending on all facts and local rules.",
+      "potential_consequence": "The outdated list could lead an applicant to misunderstand whether work activity or another exemption must be documented to continue SNAP beyond three months.",
+      "documented_consequence": "No actual denial, termination, mistaken award, reliance, or benefit loss was documented.",
+      "limitations": "This rating concerns potential effect on food assistance, not measured incidence or a proven program violation. The comparison covers printed page 9, not the entire booklet. The downloaded PDF origin and hash were preserved, but no second live-server binary hash was obtained.",
+      "independently_reviewed": true,
+      "screened_at": "2026-11-15",
+      "evidence_image": "snap-4826a-abawd-p9-2026-11-15.png",
+      "evidence_image_sha256": "2b206ca62816c6fd40f84f9efe5f65f16a765070bc9db19ff8df27599455af20"
+    },
+    {
+      "id": "snap:FS02",
+      "issue_id": "snap-public-guidance",
+      "source_id": "snap:LDSS4826A",
+      "rule_ids": [
+        "snap:NONCITIZEN2025"
+      ],
+      "exact_quote": "A refugee admitted under section 207 of the INA; or",
+      "location": "LDSS-4826A Rev. 12/23, printed and physical PDF p. 10, non-citizen eligibility list, item 4",
+      "surrounding_context": "The booklet says a person “may be eligible” and separately lists asylum under INA § 208 in item 5. It also notes that eligible children may qualify even when a parent does not.",
+      "outcome": "supported_misrepresentation",
+      "confidence": "High",
+      "significance": "Moderate",
+      "current_relevance": "Residual",
+      "historical_classification": "Outdated guidance",
+      "analysis": "The applicant booklet lists refugee and asylee status as standalone possible eligibility routes, while the amended federal statute no longer lists those statuses alone. The September 2026 court ruling protects qualifying people with humanitarian backgrounds who became lawful permanent residents; it does not restore eligibility from refugee or asylee status alone. Newer NYC guidance explains that distinction.",
+      "counterargument": "The booklet is an older edition, says only “may be eligible,” and eligibility depends on more than immigration status. The court preserves important LPR pathways and the no-wait exception; mixed-status households may seek benefits for eligible members. No applicant outcome is shown.",
+      "reviewer_outcome": "A separate reviewer inspected the exact preserved PDF page and independently checked Pub. L. 119-21 § 10108 and New York v. Rollins on 15 November 2026; the reviewer upheld this one issue family, with the LPR qualification prominent.",
+      "example": "A person with refugee status who has not become a lawful permanent resident reads the listed refugee route and expects personal SNAP eligibility on that basis alone. The current rule requires a listed category and all other conditions.",
+      "potential_consequence": "The obsolete list could create mistaken eligibility expectations or confusion about whether and for whom a household should apply.",
+      "documented_consequence": "No applicant reliance, incorrect decision, denied eligible person, or financial harm was documented.",
+      "limitations": "This is one public-guidance issue family, not a finding for each status or document. The conclusion does not mean all refugees or asylees are ineligible: humanitarian-background LPRs retain the court-protected route. The comparison covers printed page 10; no second live-server binary hash was obtained.",
+      "independently_reviewed": true,
+      "screened_at": "2026-11-15",
+      "evidence_image": "snap-4826a-noncitizen-p10-2026-11-15.png",
+      "evidence_image_sha256": "c2bd9a51c82db215cb8e119d070e597db8c807f6bc7faa9a50c1e5321fcce3f5"
     }
   ],
   "findings": [
@@ -2523,6 +2667,24 @@
       "publication_status": "approved",
       "review_date": "2026-11-12",
       "correction_status": "The March 2023 booklet displayed the glossary wording on 12 November 2026, alongside correct automatic-notice wording elsewhere. No correction or withdrawal was verified."
+    },
+    {
+      "id": "snap-abawd-obsolete-exceptions",
+      "title": "SNAP booklet retains obsolete work-rule exceptions",
+      "claim_id": "snap:FS01",
+      "related_claim_ids": [],
+      "publication_status": "approved",
+      "review_date": "2026-11-15",
+      "correction_status": "The Rev. 12/23 booklet remained linked from the NYC HRA application page on 16 November 2026. Later OTDA and NYC notices explain the updated rule; no withdrawal of this booklet was verified."
+    },
+    {
+      "id": "snap-noncitizen-obsolete-eligibility",
+      "title": "SNAP booklet retains obsolete noncitizen eligibility examples",
+      "claim_id": "snap:FS02",
+      "related_claim_ids": [],
+      "publication_status": "approved",
+      "review_date": "2026-11-15",
+      "correction_status": "The Rev. 12/23 booklet remained linked from the NYC HRA application page on 16 November 2026. NYC’s April 2026 update states the newer rule and LPR qualification; no withdrawal of the booklet was verified."
     }
   ],
   "audit": {

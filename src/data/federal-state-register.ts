@@ -15,6 +15,8 @@ export type FederalStateRecord = {
 export const approvedFederalStateFindingIds = [
   "medicare-advantage-discharge-review-route",
   "medicare-discharge-notice-request",
+  "snap-abawd-obsolete-exceptions",
+  "snap-noncitizen-obsolete-eligibility",
 ] as const;
 
 // Research-stage comparisons are deliberately separate from approved findings.
